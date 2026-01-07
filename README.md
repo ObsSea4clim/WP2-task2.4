@@ -8,8 +8,8 @@ Since GitHub cannot render the notebooks directly, you can view and execute them
 
 To see and execute the notebooks, please follow the links below:
 
-- **In_Situ_Stats_OBSSEA4CLIM.ipynb**: [Open in Binder](https://mybinder.org/v2/gh/ObsSea4clim/WP2/main?urlpath=%2Fdoc%2Ftree%2Fnotebook%2FIn_Situ_Stats_OBSSEA4CLIM.ipynb)  
-- **ObsSea4ClimDensity.ipynb**: [Open in Binder](https://mybinder.org/v2/gh/ObsSea4clim/WP2/main?urlpath=%2Fdoc%2Ftree%2Fnotebook%2FObsSea4ClimDensity.ipynb)
+- **In_Situ_Stats_OBSSEA4CLIM.ipynb**: [Open in Binder](https://mybinder.org/v2/gh/ObsSea4clim/WP2-task2.4/main?urlpath=%2Fdoc%2Ftree%2Fnotebook%2FIn_Situ_Stats_OBSSEA4CLIM.ipynb)  
+- **ObsSea4ClimDensity.ipynb**: [Open in Binder](https://mybinder.org/v2/gh/ObsSea4clim/WP2-task2.4/main?urlpath=%2Fdoc%2Ftree%2Fnotebook%2FObsSea4ClimDensity.ipynb)
 
 ## How to Use
 
