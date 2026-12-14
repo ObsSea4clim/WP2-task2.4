@@ -1,0 +1,13 @@
+cartopy
+h5netcdf
+ipywidgets
+matplotlib
+netcdf4
+numpy
+pandas<3
+pillow
+python-dateutil
+reportlab
+requests
+scipy
+xarray
